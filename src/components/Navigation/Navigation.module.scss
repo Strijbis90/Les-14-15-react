@@ -1,0 +1,16 @@
+.nav {
+    display: flex;
+    gap: 16px;
+    padding: 24px;
+}
+
+.link {
+    color: #50535c;
+    text-decoration: none;
+}
+
+.active {
+    color: #2c2f39;
+    font-weight: 700;
+    text-decoration: underline;
+}
